@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 # http://samtools.github.io/bcftools/howtos/variant-calling.html
 
 reference_fa="/data/biodata/references/galGal6a/Gallus_gallus.GRCg6a.dna.toplevel.fa"
